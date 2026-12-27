@@ -1,0 +1,7 @@
+REJECT line 2 SYN-INVALID: missing or non 0/1 field
+SUMMARY rows=0 fails=0 rejected=1
+TIMING set expected=1 observed=1 PASS
+TIMING reset_before_edge expected=1 observed=1 PASS
+TIMING reset_after_edge expected=0 observed=0 PASS
+TIMING_SUMMARY fails=0
+tb/tb_controller.v:83: $finish called at 26 (1ns)

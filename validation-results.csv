@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"16 rows, 0 fails, 0 rejected, timing correct",SUMMARY rows=16 fails=0 rejected=0; TIMING_SUMMARY fails=0,PASS,evidence/normal.log
+T02,Missing or empty input,"Row rejected, not simulated",REJECT line 2 SYN-MISSING: missing or non 0/1 field; SUMMARY rows=0 fails=0 rejected=1; TIMING_SUMMARY fails=0,PASS,evidence/missing.log
+T03,Constraint violation,Row with value 2 rejected,REJECT line 2 SYN-INVALID: missing or non 0/1 field; SUMMARY rows=0 fails=0 rejected=1; TIMING_SUMMARY fails=0,PASS,evidence/invalid.log
+T04,Wrong expected value,Testbench reports 1 mismatch,SYN-WRONG reset=0 enable=1 a=1 b=1 expected=0 observed=1 FAIL; SUMMARY rows=1 fails=1 rejected=0; TIMING_SUMMARY fails=0,PASS,evidence/wrong-expected.log
